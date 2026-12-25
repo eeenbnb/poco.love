@@ -1,4 +1,4 @@
-import { setupDevPlatform } from "@cloudflare/next-on-pages/next-dev";
+import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
@@ -8,6 +8,10 @@ const nextConfig = {
   async rewrites() {
     return [
       {
+        source: "/udn",
+        destination: "/udn.html",
+      },
+      {
         source: "/drop-twitch/:path*",
         destination: "https://eeenbnb.github.io/drop-twitch/:path*",
       },
@@ -15,8 +19,9 @@ const nextConfig = {
   },
 };
 
-if (process.env.NODE_ENV === "development") {
-  await setupDevPlatform();
-}
-
 export default nextConfig;
+
+// `next dev` で Cloudflare のバインディングを使えるようにする
+if (process.env.NODE_ENV === "development") {
+  initOpenNextCloudflareForDev();
+}
