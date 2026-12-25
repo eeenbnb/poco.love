@@ -3,19 +3,19 @@
   "private": true,
   "scripts": {
     "build": "turbo build",
-    "build:meme": "npm run pages:build -w ./apps/meme",
+    "build:meme": "npm run cf:build -w ./apps/meme",
     "dev": "turbo dev",
     "lint": "turbo lint",
     "format": "prettier --write \"**/*.{ts,tsx,md}\"",
     "gen:components": "npm run generate:components -w packages/components"
   },
   "devDependencies": {
-    "prettier": "^3.2.5",
-    "turbo": "^2.1.1",
-    "typescript": "^5.4.5"
+    "prettier": "^3.10.3",
+    "turbo": "^2.11.17",
+    "typescript": "~6.0.3"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=20.9"
   },
   "packageManager": "npm@10.8.2",
   "workspaces": [
