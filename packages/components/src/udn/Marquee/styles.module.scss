@@ -1,0 +1,47 @@
+.marqueeClip {
+  flex: none;
+  position: relative;
+  z-index: 6;
+  overflow: hidden;
+  padding-top: 16px;
+  margin-top: -28px;
+}
+
+.marquee {
+  position: relative;
+  background: var(--pink-deep, #f45d8b);
+  color: #fff;
+  overflow: hidden;
+  width: calc(100% + 32px);
+  margin: 0 -16px;
+  transform: rotate(-1.1deg);
+  box-shadow: 0 12px 30px rgba(244, 93, 139, 0.35);
+}
+
+.marqueeTrack {
+  display: flex;
+  width: max-content;
+  animation: scroll 26s linear infinite;
+  padding: 9px 0 calc(18px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+}
+
+.item {
+  font-family: "Zen Maru Gothic", sans-serif;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  padding: 0 22px;
+  white-space: nowrap;
+}
+
+@keyframes scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marqueeTrack {
+    animation-duration: 0.001s !important;
+    animation-iteration-count: 1 !important;
+  }
+}

@@ -1,0 +1,29 @@
+.layout {
+  --teal-950: #04222c;
+  --teal-800: #08404f;
+  --teal-bright: #1490ad;
+  --pink: #ff9eb8;
+  --pink-deep: #f45d8b;
+  --magenta: #c13b8f;
+  --noodle: #fff0cf;
+
+  box-sizing: border-box;
+  position: fixed;
+  inset: 0;
+  margin: 0;
+  overflow: hidden;
+  color: #fff;
+  background: var(--pink-deep);
+  height: 100vh;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", sans-serif;
+  -webkit-font-smoothing: antialiased;
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+}

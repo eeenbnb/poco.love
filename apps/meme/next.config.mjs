@@ -8,10 +8,6 @@ const nextConfig = {
   async rewrites() {
     return [
       {
-        source: "/udn",
-        destination: "/udn.html",
-      },
-      {
         source: "/drop-twitch/:path*",
         destination: "https://eeenbnb.github.io/drop-twitch/:path*",
       },
