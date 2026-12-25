@@ -4,6 +4,8 @@
   "scripts": {
     "build": "turbo build",
     "build:meme": "npm run cf:build -w ./apps/meme",
+    "cf:build": "npm run cf:build -w ./apps/meme",
+    "cf:deploy": "npm run cf:deploy -w ./apps/meme",
     "dev": "turbo dev",
     "lint": "turbo lint",
     "format": "prettier --write \"**/*.{ts,tsx,md}\"",
