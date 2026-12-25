@@ -35,10 +35,22 @@ const Page: NextPage = () => {
         <meta name="color-scheme" content="dark" />
         <meta
           name="description"
-          content="VTuber「うどんのにこみ」のホームページ。"
+          content="うどんのにこみ"
         />
         <link rel="icon" href="data:," />
         <title>うどんのにこみ</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
+        {/* /udn ページ専用でフォントを読み込むためルールを無効化 */}
+        {/* eslint-disable-next-line @next/next/no-page-custom-font */}
+        <link
+          href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap"
+          rel="stylesheet"
+        />
         <link rel="preload" as="image" href="/images/udn/hoodie.webp" />
         <link rel="preload" as="image" href="/images/udn/jersey.webp" />
       </Head>
